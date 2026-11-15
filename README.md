@@ -29,6 +29,7 @@ Problem Solving
 | [0020-valid-parentheses](https://github.com/ar-lw/Leetcode/tree/master/0020-valid-parentheses) |
 | [0067-add-binary](https://github.com/ar-lw/Leetcode/tree/master/0067-add-binary) |
 | [0168-excel-sheet-column-title](https://github.com/ar-lw/Leetcode/tree/master/0168-excel-sheet-column-title) |
+| [0804-unique-morse-code-words](https://github.com/ar-lw/Leetcode/tree/master/0804-unique-morse-code-words) |
 | [1021-remove-outermost-parentheses](https://github.com/ar-lw/Leetcode/tree/master/1021-remove-outermost-parentheses) |
 | [1154-day-of-the-year](https://github.com/ar-lw/Leetcode/tree/master/1154-day-of-the-year) |
 | [1189-maximum-number-of-balloons](https://github.com/ar-lw/Leetcode/tree/master/1189-maximum-number-of-balloons) |
@@ -49,6 +50,7 @@ Problem Solving
 | [0142-linked-list-cycle-ii](https://github.com/ar-lw/Leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/ar-lw/Leetcode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0219-contains-duplicate-ii](https://github.com/ar-lw/Leetcode/tree/master/0219-contains-duplicate-ii) |
+| [0804-unique-morse-code-words](https://github.com/ar-lw/Leetcode/tree/master/0804-unique-morse-code-words) |
 | [1189-maximum-number-of-balloons](https://github.com/ar-lw/Leetcode/tree/master/1189-maximum-number-of-balloons) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/ar-lw/Leetcode/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 ## Counting
@@ -89,6 +91,7 @@ Problem Solving
 | [0287-find-the-duplicate-number](https://github.com/ar-lw/Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/ar-lw/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ar-lw/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0804-unique-morse-code-words](https://github.com/ar-lw/Leetcode/tree/master/0804-unique-morse-code-words) |
 | [1051-height-checker](https://github.com/ar-lw/Leetcode/tree/master/1051-height-checker) |
 | [1732-find-the-highest-altitude](https://github.com/ar-lw/Leetcode/tree/master/1732-find-the-highest-altitude) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/ar-lw/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
