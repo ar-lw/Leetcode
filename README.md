@@ -97,6 +97,7 @@ Problem Solving
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/ar-lw/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ar-lw/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0804-unique-morse-code-words](https://github.com/ar-lw/Leetcode/tree/master/0804-unique-morse-code-words) |
+| [1046-last-stone-weight](https://github.com/ar-lw/Leetcode/tree/master/1046-last-stone-weight) |
 | [1051-height-checker](https://github.com/ar-lw/Leetcode/tree/master/1051-height-checker) |
 | [1732-find-the-highest-altitude](https://github.com/ar-lw/Leetcode/tree/master/1732-find-the-highest-altitude) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/ar-lw/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -205,4 +206,8 @@ Problem Solving
 |  |
 | ------- |
 | [1732-find-the-highest-altitude](https://github.com/ar-lw/Leetcode/tree/master/1732-find-the-highest-altitude) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [1046-last-stone-weight](https://github.com/ar-lw/Leetcode/tree/master/1046-last-stone-weight) |
 <!---LeetCode Topics End-->
