@@ -55,6 +55,7 @@ Problem Solving
 | [0142-linked-list-cycle-ii](https://github.com/ar-lw/Leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/ar-lw/Leetcode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0219-contains-duplicate-ii](https://github.com/ar-lw/Leetcode/tree/master/0219-contains-duplicate-ii) |
+| [0560-subarray-sum-equals-k](https://github.com/ar-lw/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0804-unique-morse-code-words](https://github.com/ar-lw/Leetcode/tree/master/0804-unique-morse-code-words) |
 | [1189-maximum-number-of-balloons](https://github.com/ar-lw/Leetcode/tree/master/1189-maximum-number-of-balloons) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/ar-lw/Leetcode/tree/master/3541-find-most-frequent-vowel-and-consonant) |
@@ -99,6 +100,7 @@ Problem Solving
 | [0287-find-the-duplicate-number](https://github.com/ar-lw/Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/ar-lw/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ar-lw/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0560-subarray-sum-equals-k](https://github.com/ar-lw/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/ar-lw/Leetcode/tree/master/0643-maximum-average-subarray-i) |
 | [0804-unique-morse-code-words](https://github.com/ar-lw/Leetcode/tree/master/0804-unique-morse-code-words) |
 | [1046-last-stone-weight](https://github.com/ar-lw/Leetcode/tree/master/1046-last-stone-weight) |
@@ -213,6 +215,7 @@ Problem Solving
 ## Prefix Sum
 |  |
 | ------- |
+| [0560-subarray-sum-equals-k](https://github.com/ar-lw/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [1732-find-the-highest-altitude](https://github.com/ar-lw/Leetcode/tree/master/1732-find-the-highest-altitude) |
 ## Heap (Priority Queue)
 |  |
