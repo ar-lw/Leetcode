@@ -103,6 +103,7 @@ Problem Solving
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ar-lw/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/ar-lw/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/ar-lw/Leetcode/tree/master/0643-maximum-average-subarray-i) |
+| [0704-binary-search](https://github.com/ar-lw/Leetcode/tree/master/0704-binary-search) |
 | [0804-unique-morse-code-words](https://github.com/ar-lw/Leetcode/tree/master/0804-unique-morse-code-words) |
 | [1046-last-stone-weight](https://github.com/ar-lw/Leetcode/tree/master/1046-last-stone-weight) |
 | [1051-height-checker](https://github.com/ar-lw/Leetcode/tree/master/1051-height-checker) |
@@ -190,6 +191,7 @@ Problem Solving
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/ar-lw/Leetcode/tree/master/0287-find-the-duplicate-number) |
+| [0704-binary-search](https://github.com/ar-lw/Leetcode/tree/master/0704-binary-search) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/ar-lw/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Sorting
 |  |
