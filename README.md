@@ -10,6 +10,7 @@ Problem Solving
 | [0007-reverse-integer](https://github.com/ar-lw/Leetcode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/ar-lw/Leetcode/tree/master/0009-palindrome-number) |
 | [0067-add-binary](https://github.com/ar-lw/Leetcode/tree/master/0067-add-binary) |
+| [0069-sqrtx](https://github.com/ar-lw/Leetcode/tree/master/0069-sqrtx) |
 | [0168-excel-sheet-column-title](https://github.com/ar-lw/Leetcode/tree/master/0168-excel-sheet-column-title) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/ar-lw/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ar-lw/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -190,6 +191,7 @@ Problem Solving
 ## Binary Search
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/ar-lw/Leetcode/tree/master/0069-sqrtx) |
 | [0287-find-the-duplicate-number](https://github.com/ar-lw/Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0704-binary-search](https://github.com/ar-lw/Leetcode/tree/master/0704-binary-search) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/ar-lw/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -229,4 +231,8 @@ Problem Solving
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/ar-lw/Leetcode/tree/master/0053-maximum-subarray) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/ar-lw/Leetcode/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
