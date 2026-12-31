@@ -246,4 +246,8 @@ Problem Solving
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/ar-lw/Leetcode/tree/master/0069-sqrtx) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/ar-lw/Leetcode/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
