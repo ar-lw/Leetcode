@@ -203,6 +203,7 @@ Problem Solving
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/ar-lw/Leetcode/tree/master/0069-sqrtx) |
+| [0278-first-bad-version](https://github.com/ar-lw/Leetcode/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/ar-lw/Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0704-binary-search](https://github.com/ar-lw/Leetcode/tree/master/0704-binary-search) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/ar-lw/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -250,4 +251,8 @@ Problem Solving
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/ar-lw/Leetcode/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/ar-lw/Leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
