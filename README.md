@@ -38,6 +38,7 @@ Problem Solving
 | [1154-day-of-the-year](https://github.com/ar-lw/Leetcode/tree/master/1154-day-of-the-year) |
 | [1189-maximum-number-of-balloons](https://github.com/ar-lw/Leetcode/tree/master/1189-maximum-number-of-balloons) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/ar-lw/Leetcode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [1796-second-largest-digit-in-a-string](https://github.com/ar-lw/Leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/ar-lw/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2409-count-days-spent-together](https://github.com/ar-lw/Leetcode/tree/master/2409-count-days-spent-together) |
 | [2864-maximum-odd-binary-number](https://github.com/ar-lw/Leetcode/tree/master/2864-maximum-odd-binary-number) |
@@ -62,6 +63,7 @@ Problem Solving
 | [0560-subarray-sum-equals-k](https://github.com/ar-lw/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0804-unique-morse-code-words](https://github.com/ar-lw/Leetcode/tree/master/0804-unique-morse-code-words) |
 | [1189-maximum-number-of-balloons](https://github.com/ar-lw/Leetcode/tree/master/1189-maximum-number-of-balloons) |
+| [1796-second-largest-digit-in-a-string](https://github.com/ar-lw/Leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/ar-lw/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/ar-lw/Leetcode/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 ## Counting
